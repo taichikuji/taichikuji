@@ -12,6 +12,8 @@ I am a Senior Site Reliability Engineer interested in cloud infrastructure, netw
 - 🌐 [DiscordID](https://github.com/taichikuji/discordid), is a dynamic website which allows you to share your Discord - ID - to other people so that they can visit your profile, add you as a friend, or strike a new conversation!
 - 📋 [Simplemenu](https://github.com/taichikuji/simplemenu), is a project born as an alternative launcher for SBCs, such as the Powkiddy v90. It is, as the name implies, simple to use and understand!
 - ⚡ TRMNL plugins: [TRMNLGotchi](https://github.com/taichikuji/trmnl-tamagotchi-plugin), [ARC Raiders](https://github.com/taichikuji/trmnl-arc-raiders-plugin), [STONKS](https://github.com/taichikuji/trmnl-yahoo-finances-plugin) — [browse all recipes](https://trmnl.com/recipes?user_id=28055).
+
+  [![TRMNL recipes](https://badges.trmnl.us/badge/recipes?userId=28055)](https://trmnl.com/recipes?user_id=28055) [![Total TRMNL installs](https://badges.trmnl.us/badge/installs?userId=28055)](https://trmnl.com/recipes?user_id=28055) [![Total TRMNL forks](https://badges.trmnl.us/badge/forks?userId=28055)](https://trmnl.com/recipes?user_id=28055) [![Total TRMNL connections](https://badges.trmnl.us/badge/connections?userId=28055)](https://trmnl.com/recipes?user_id=28055)
 - 🗂️ [Stasher](https://github.com/taichikuji/Stasher), is a Chromium extension. It allows you to save tabs using Chrome's tab groups, as well as regular tabs. Allows you to focus on the right thing, and save resources at the same time!
 - 🦝 [Linker](https://github.com/taichikuji/Linker), is also a Chromium extension which is born to fix something which few others tried... Go/Links, but also dynamic? Check it out!
 
